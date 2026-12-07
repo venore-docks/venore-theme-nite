@@ -3,7 +3,7 @@ import type { ThemeManifest } from "@venore/theme-sdk";
 export const niteManifest: ThemeManifest = {
   key: "nite",
   name: "Nite",
-  version: "2.0.0",
+  version: "2.0.3",
   themeContractVersion: "7.0.0",
   // A marca usa o logo real do site (brand.logoUrl de contexts/settings), via PlatformBrand. Cor
   // aproxima o magenta neon de --primary no modo claro (referência visual do tema).
